@@ -1,0 +1,20 @@
+{
+  "name": "rhythmguard-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal demo repo for stylelint-plugin-rhythmguard install -> lint -> autofix workflow",
+  "license": "MIT",
+  "scripts": {
+    "demo:reset": "node scripts/reset-demo.mjs",
+    "lint": "stylelint \"styles/**/*.css\"",
+    "lint:fix": "stylelint \"styles/**/*.css\" --fix",
+    "lint:report": "node scripts/lint-report.mjs",
+    "demo:check": "npm run demo:reset && npm run lint",
+    "demo:autofix": "npm run demo:reset && npm run lint:fix && npm run lint",
+    "ci": "npm run demo:autofix"
+  },
+  "devDependencies": {
+    "stylelint": "^16.15.0",
+    "stylelint-plugin-rhythmguard": "^1.1.0"
+  }
+}
