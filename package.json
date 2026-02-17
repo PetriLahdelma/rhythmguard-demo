@@ -11,10 +11,10 @@
     "lint:report": "node scripts/lint-report.mjs",
     "demo:check": "npm run demo:reset && npm run lint",
     "demo:autofix": "npm run demo:reset && npm run lint:fix && npm run lint",
-    "ci": "npm run demo:autofix"
+    "ci": "npm run demo:autofix && npm run lint:report && npm run demo:reset"
   },
   "devDependencies": {
     "stylelint": "^16.15.0",
-    "stylelint-plugin-rhythmguard": "^1.1.0"
+    "stylelint-plugin-rhythmguard": "^1.2.1"
   }
 }

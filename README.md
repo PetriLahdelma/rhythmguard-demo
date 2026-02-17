@@ -42,7 +42,7 @@ with deterministic nearest-scale autofix and explicit `tokenMap` replacements.
 - `npm run lint` runs stylelint checks
 - `npm run lint:fix` applies autofixes
 - `npm run lint:report` writes JSON report to `reports/stylelint-report.json`
-- `npm run ci` runs reset -> autofix -> lint clean
+- `npm run ci` runs reset -> autofix -> lint clean -> report -> reset (clean working tree)
 
 ## Expected fixed result
 
@@ -66,3 +66,4 @@ After `npm run demo:autofix`, `styles/demo.css` converges to tokenized, on-scale
 
 - Plugin: https://www.npmjs.com/package/stylelint-plugin-rhythmguard
 - Source: https://github.com/PetriLahdelma/stylelint-plugin-rhythmguard
+- Article: https://dev.to/petrilahdelma/enforcing-your-spacing-standards-with-rhythmguard-a-custom-stylelint-plugin-1ojj

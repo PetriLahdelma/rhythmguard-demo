@@ -27,6 +27,3 @@ jobs:
 
       - name: Demo autofix flow
         run: npm run ci
-
-      - name: Report output
-        run: npm run lint:report || true
